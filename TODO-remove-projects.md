@@ -1,0 +1,1 @@
+# Remove Blank Projects Plan\n\n**Updated Plan:**\n- Keep only 1st (Smart City Citizen Activity Dataset) and 5th (Memory Management System)\n- Remove indices 1,2,3,4\n\n1. [x] Copy FIXED_ProjectsSection.tsx to ProjectsSection.tsx\n2. Edit ProjectsSection.tsx projects array to [projects[0], projects[4]]\n3. Update TODOs\n4. Verify

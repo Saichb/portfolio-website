@@ -1,0 +1,1 @@
+# Project Updates Progress\n- [x] Smart City image updated\n- [x] Memory Management project added with image\n- [x] Blank projects removed (only 2 projects now)\n- [ ] Add Health-and-Fitness project\n- [ ] Fitness image copied to public/project-images/fitness.jpg
