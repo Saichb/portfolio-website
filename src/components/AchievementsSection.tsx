@@ -18,7 +18,7 @@ const achievements: Achievement[] = [
     description: "Mastered diverse coding challenges across platforms building algorithmic foundation",
     date: "Ongoing",
     icon: Trophy,
-    highlight: "Expert",
+    highlight: "100+ Codes Solved",
     color: "from-emerald-500 to-green-600",
   },
   {
@@ -27,7 +27,7 @@ const achievements: Achievement[] = [
     description: "Conquered DSA problems for interview prep and company challenges",
     date: "2023-2025",
     icon: Star,
-    highlight: "DSA Expert",
+    highlight: "100+ GFG Solved",
     color: "from-blue-500 to-indigo-600",
   },
   {
@@ -77,12 +77,12 @@ const AchievementsSection = () => {
               <div className="bg-white/5 hover:bg-white/10 backdrop-blur-xl rounded-2xl p-8 h-full border border-white/20 hover:border-primary/50 shadow-lg hover:shadow-xl transition-all duration-500 relative overflow-hidden">
                 <div className="absolute inset-0 bg-gradient-to-br opacity-0 group-hover:opacity-5 transition-opacity duration-500 from-primary/20 to-secondary/20" />
                 <div className="relative z-10">
-                  {/* Large colored icon/logo at top */}
+                  {/* Large colored logo/icon at top */}
                   <div className={`w-24 h-24 rounded-3xl shadow-2xl border-4 border-white/20 flex items-center justify-center mx-auto mb-6 bg-gradient-to-br ${achievement.color}`}>
                     <achievement.icon className="w-14 h-14 text-white drop-shadow-xl" />
                   </div>
-                  {/* Highlight badge next to it */}
-                  <div className={`px-4 py-2 rounded-xl bg-gradient-to-r ${achievement.color} text-white text-xs font-bold uppercase tracking-wider shadow-lg border inline-block mb-6`}>
+                  {/* Highlight badge */}
+                  <div className={`px-4 py-2 rounded-xl bg-gradient-to-r ${achievement.color} text-white text-xs font-bold uppercase tracking-wider shadow-lg border mx-auto mb-6 inline-block`}>
                     {achievement.highlight}
                   </div>
                   <h3 className="text-white font-bold text-xl mb-4 text-center leading-tight">{achievement.title}</h3>
